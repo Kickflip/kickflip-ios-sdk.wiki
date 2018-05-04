@@ -1,0 +1,1 @@
+FYI to anyone looking at this service, it's a scam. You sign up with GitHub and they automatically bill you every month without any way to contact them and the GitHub login doesn't work. I had to cancel my visa to stop being billed $65CAD every month for this service.
